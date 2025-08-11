@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Team Building - Pirineo Aragonés</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+        .section-title {
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 4px;
+            background-color: #3b82f6;
+            border-radius: 9999px;
+        }
+        .card {
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="p-6 md:p-12">
+
+    <!-- Header Section -->
+    <header class="text-center mb-12">
+        <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-2">Catálogo de Actividades</h1>
+        <p class="text-xl text-gray-600">Presupuestos y opciones de Team Building en el Pirineo Aragonés</p>
+    </header>
+
+    <!-- Main Content Grid -->
+    <div class="space-y-12">
+
+        <!-- 1. Actividades Disponibles Section -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-lg">
+            <h2 class="text-3xl font-semibold text-gray-800 mb-6 section-title">Actividades Disponibles</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-2 gap-8">
+                <!-- Card for Actividad Ganadería Extensiva -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md card">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Actividad de Ganadería Extensiva</h3>
+                    <p class="text-gray-600 mb-4">Jornada interpretativa para conocer la ganadería extensiva y su impacto en el paisaje y la cultura del Valle de Benasque.</p>
+                    <div class="space-y-2 text-sm text-gray-700">
+                        <div class="flex items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-2 mr-2 text-gray-500"><path d="M14 19a6 6 0 0 0-12 0"/><circle cx="8" cy="9" r="4"/><path d="M22 19a6 6 0 0 0-6-6 4 4 0 1 0 0-8c2.81 0 5.42 1.94 5.92 4"/></svg>
+                            <span>**Guía:** Cristina Bonilla Maas (Guía de montaña y veterinaria)</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock mr-2 text-gray-500"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            <span>**Duración:** 7 horas</span>
+                        </div>
+                    </div>
+                    <div class="mt-4 p-4 bg-white rounded-lg shadow">
+                        <h4 class="font-semibold text-gray-900 mb-2">Presupuestos:</h4>
+                        <ul class="list-disc list-inside text-gray-700 space-y-1 text-sm">
+                            <li>**Sahún con quesería:** €180 por guía</li>
+                            <li>**Sierra de Chía con comida:** €180 por guía</li>
+                            <li>**Castejón con ganadería:** €280 por guía</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card for Actividad en Montaña David Félez -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md card">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Actividad en Montaña</h3>
+                    <p class="text-gray-600 mb-4">Senderismo o trail running con un guía certificado para grupos grandes, enfocada en la colaboración y la superación.</p>
+                    <div class="space-y-2 text-sm text-gray-700">
+                        <div class="flex items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-2 mr-2 text-gray-500"><path d="M14 19a6 6 0 0 0-12 0"/><circle cx="8" cy="9" r="4"/><path d="M22 19a6 6 0 0 0-6-6 4 4 0 1 0 0-8c2.81 0 5.42 1.94 5.92 4"/></svg>
+                            <span>**Guía:** David Félez Bernal (MON BENAS)</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users mr-2 text-gray-500"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                            <span>**Tamaño del grupo:** Más de 10 personas</span>
+                        </div>
+                    </div>
+                    <div class="mt-4 p-4 bg-white rounded-lg shadow">
+                        <h4 class="font-semibold text-gray-900 mb-2">Presupuestos por grupo:</h4>
+                        <ul class="list-disc list-inside text-gray-700 space-y-1 text-sm">
+                            <li>**Media jornada:** €160 (sin IVA)</li>
+                            <li>**Jornada completa:** €240 (sin IVA)</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Card for Barranquismo -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md card">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Barranquismo en la Sierra de Guara</h3>
+                    <p class="text-gray-600 mb-4">Aventura acuática que fomenta la confianza y la superación personal en un entorno natural espectacular.</p>
+                    <div class="mt-4 p-4 bg-white rounded-lg shadow">
+                        <h4 class="font-semibold text-gray-900 mb-2">Presupuesto estimado por persona:</h4>
+                        <ul class="list-disc list-inside text-gray-700 space-y-1 text-sm">
+                            <li>**Guía certificado:** €45 - €60</li>
+                            <li>**Equipo técnico:** €20 - €30</li>
+                            <li>**Seguro de accidentes:** €5 - €8</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card for Caminata en Plano Secuencia -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md card">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">"Caminata en Plano Secuencia"</h3>
+                    <p class="text-gray-600 mb-4">Actividad creativa para filmar una pieza audiovisual, promoviendo la organización, la creatividad y la colaboración.</p>
+                    <div class="mt-4 p-4 bg-white rounded-lg shadow">
+                        <h4 class="font-semibold text-gray-900 mb-2">Presupuesto estimado por persona:</h4>
+                        <ul class="list-disc list-inside text-gray-700 space-y-1 text-sm">
+                            <li>**Facilitador:** €35 - €50</li>
+                            <li>**Material de apoyo:** €10 - €15</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Opciones de Alojamiento y Transporte Section -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-lg">
+            <h2 class="text-3xl font-semibold text-gray-800 mb-6 section-title">Alojamiento y Transporte</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Alojamiento table -->
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Opciones de Alojamiento</h3>
+                    <div class="overflow-x-auto rounded-lg shadow">
+                        <table class="min-w-full bg-white text-left text-sm">
+                            <thead class="bg-gray-100 border-b border-gray-200">
+                                <tr>
+                                    <th scope="col" class="px-6 py-3 font-medium text-gray-700">Tipo de Alojamiento</th>
+                                    <th scope="col" class="px-6 py-3 font-medium text-gray-700">Coste Estimado por Persona/Noche</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b border-gray-200">
+                                    <td class="px-6 py-4 text-gray-800">Hotel rural (habitación doble)</td>
+                                    <td class="px-6 py-4 text-gray-800">€60 - €100</td>
+                                </tr>
+                                <tr class="border-b border-gray-200">
+                                    <td class="px-6 py-4 text-gray-800">Casa rural completa (grupos)</td>
+                                    <td class="px-6 py-4 text-gray-800">€40 - €70</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Transporte table -->
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Opciones de Transporte</h3>
+                    <div class="overflow-x-auto rounded-lg shadow">
+                        <table class="min-w-full bg-white text-left text-sm">
+                            <thead class="bg-gray-100 border-b border-gray-200">
+                                <tr>
+                                    <th scope="col" class="px-6 py-3 font-medium text-gray-700">Concepto</th>
+                                    <th scope="col" class="px-6 py-3 font-medium text-gray-700">Coste Estimado</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b border-gray-200">
+                                    <td class="px-6 py-4 text-gray-800">Minibús 20 personas (traslado día completo)</td>
+                                    <td class="px-6 py-4 text-gray-800">€400 - €600</td>
+                                </tr>
+                                <tr class="border-b border-gray-200">
+                                    <td class="px-6 py-4 text-gray-800">Vehículo 4x4 (traslados en zonas de difícil acceso)</td>
+                                    <td class="px-6 py-4 text-gray-800">€150 - €250 por día</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Cómo Calcular un Presupuesto Section -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-lg">
+            <h2 class="text-3xl font-semibold text-gray-800 mb-6 section-title">Cálculo de Presupuesto</h2>
+            <div class="space-y-6">
+                <!-- Step 1 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-sm flex items-start space-x-4">
+                    <div class="flex-shrink-0 w-10 h-10 bg-blue-500 text-white rounded-full flex items-center justify-center text-xl font-bold">1</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-1">Calcular el Coste Total (Bruto)</h3>
+                        <p class="text-gray-700">Suma el coste de todas las actividades, alojamiento, comidas y transporte seleccionados para el grupo.</p>
+                        <code class="block mt-2 p-3 bg-gray-100 rounded-lg text-sm font-mono text-gray-800">Coste Total (Bruto) = Coste Actividades + Coste Alojamiento + Coste Comidas + Coste Transporte</code>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-sm flex items-start space-x-4">
+                    <div class="flex-shrink-0 w-10 h-10 bg-blue-500 text-white rounded-full flex items-center justify-center text-xl font-bold">2</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-1">Aplicar tu Margen de Beneficio</h3>
+                        <p class="text-gray-700">Multiplica el coste bruto por el porcentaje de beneficio que desees aplicar (por ejemplo, 1.20 para un 20% de margen).</p>
+                        <code class="block mt-2 p-3 bg-gray-100 rounded-lg text-sm font-mono text-gray-800">Precio Final = Coste Total (Bruto) x (1 + % de tu margen de beneficio)</code>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-sm flex items-start space-x-4">
+                    <div class="flex-shrink-0 w-10 h-10 bg-blue-500 text-white rounded-full flex items-center justify-center text-xl font-bold">3</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-1">Obtener el Precio por Persona</h3>
+                        <p class="text-gray-700">Divide el precio final entre el número de participantes para obtener el coste individual.</p>
+                        <code class="block mt-2 p-3 bg-gray-100 rounded-lg text-sm font-mono text-gray-800">Precio por Persona = Precio Final / Nº de participantes</code>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </div>
+
+</body>
+</html>
